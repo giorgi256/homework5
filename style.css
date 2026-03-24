@@ -1,0 +1,79 @@
+body{
+    background-image: url(./image/Frame\ \(1\).png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    height: 100vh;
+    margin: auto;   
+}
+img{
+    width: 500px;
+}
+h1{
+    margin-bottom: 30px;
+    color: white;
+    font-size: 30px;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+}
+p{
+    color: rgb(202, 198, 198);
+}
+.address{
+    color: white;
+    margin-top: 5px;
+}
+.buttons{
+    display: flex;
+    margin-top: 30px;
+}
+button > img{
+    width: 20px;
+    height: 20px;
+    margin-right: 20px;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    margin-right: 20px;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+}
+button{
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    height: 50px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+.text{
+    margin-bottom: 20px;
+    width: 307px;
+    font-size: smaller;
+    line-height: 20px;
+}
+.left > button{
+    width: 180px;
+}
+.right > button{
+    width: 160px;
+}
